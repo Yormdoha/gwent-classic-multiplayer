@@ -8,7 +8,7 @@ var card_dict = JSON.parse(
 + ', { "name": "Commander\'s Horn", "id": "2", "deck": "special", "row": "", "strength": "", "ability": "horn", "filename": "horn", "count": "3" }'
 + ', { "name": "Dandelion", "id": "11", "deck": "neutral", "row": "close", "strength": "2", "ability": "horn", "filename": "dandelion", "count": "1" }'
 + ', { "name": "Emiel Regis Rohellec Terzieff", "id": "", "deck": "neutral", "row": "close", "strength": "5", "ability": "", "filename": "emiel", "count": "1" }'
-+ ', { "name": "Geralt of Rivia", "id": "138", "deck": "neutral", "row": "close", "strength": "15", "ability": "hero muster", "filename": "geralt", "count": "1", "muster": "Roach" }'
++ ', { "name": "Вова хуй", "id": "138", "deck": "neutral", "row": "close", "strength": "15", "ability": "hero muster", "filename": "geralt", "count": "1", "muster": "Roach" }'
 + ', { "name": "Impenetrable Fog", "id": "5", "deck": "weather", "row": "", "strength": "", "ability": "fog", "filename": "fog", "count": "3" }'
 + ', { "name": "Scorch", "id": "3", "deck": "special", "row": "", "strength": "", "ability": "scorch", "filename": "scorch", "count": "3" }'
 + ', { "name": "Torrential Rain", "id": "6", "deck": "weather", "row": "", "strength": "", "ability": "rain", "filename": "rain", "count": "3" }'
